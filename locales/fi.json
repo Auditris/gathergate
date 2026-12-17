@@ -170,7 +170,7 @@
   "validator.unknown": "Tämän kentän tarkistussääntöä ei tunnisteta. Ota yhteyttä tietopyynnön lähettäjään.",
   "validator.email.invalid": "Anna kelvollinen sähköpostiosoite",
   "validator.url.protocol": "Verkko-osoitteen alussa on oltava https:// tai http://",
-  "validator.url.invalid": "Anna kelvollinen verkko-osoite (esim. https://esimerkki.fi)",
+  "validator.url.invalid": "Anna kelvollinen verkko-osoite (esim. https://example.com)",
   "validator.phoneE164.invalid": "Anna puhelinnumero kansainvälisessä muodossa: ensin +-merkki, sitten maatunnus ja numero (esim. +358 40 123 4567)",
   "validator.iban.format": "IBANin alussa on oltava kaksikirjaiminen maatunnus ja kaksi tarkistenumeroa",
   "validator.iban.checksum": "IBANin tarkistesumma on virheellinen (modulo 97)",
